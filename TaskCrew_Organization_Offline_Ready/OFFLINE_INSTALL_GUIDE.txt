@@ -1,0 +1,47 @@
+TASK CREW - OFFLINE ORGANIZATION DEPLOYMENT & DESKTOP SHORTCUT GUIDE
+======================================================================
+
+Can this run on an organization PC with NO Internet and NO Python?
+YES. TaskCrew.exe is a self-contained Windows executable built with PyInstaller.
+It already bundles Python 3.13, PySide6 (Qt6), SQLite3, Pillow, and Visual C++
+runtime libraries inside the single executable file.
+
+No internet connection, no Python installation, and no Administrator privileges
+are required.
+
+OPTION 1: ONE-CLICK INSTALL + AUTOMATIC DESKTOP SHORTCUT (RECOMMENDED)
+----------------------------------------------------------------------
+1. Copy the offline release folder (or extract TaskCrew_Organization_Offline_Ready.zip)
+   to the target Windows PC via USB drive or local network share.
+2. Double-click "Install_TaskCrew.bat".
+   - Automatically stops any older running instance
+   - Copies the latest TaskCrew.exe to %LOCALAPPDATA%\Programs\TaskCrew\
+   - Automatically creates Desktop shortcut ("Task Crew") and Start Menu shortcut
+   - Offers to launch Task Crew immediately.
+
+OPTION 2: PORTABLE RUN + MANUAL DESKTOP SHORTCUT
+------------------------------------------------
+If you want to run TaskCrew.exe from any folder without running Install_TaskCrew.bat:
+1. Copy "TaskCrew.exe" to a permanent folder (e.g. D:\Apps\TaskCrew\TaskCrew.exe).
+2. Right-click "TaskCrew.exe" -> "Show more options" (Windows 11) -> "Send to" ->
+   "Desktop (create shortcut)".
+   OR Right-click Desktop -> "New" -> "Shortcut" -> Browse to TaskCrew.exe ->
+   Name it "Task Crew" -> Finish.
+3. Double-click the "Task Crew" Desktop shortcut anytime to open it.
+
+All tasks, activity history, personal logos, and local backups are saved
+persistently on that PC inside:
+  %LOCALAPPDATA%\TaskCrew\
+
+PREPARING A FRESH PROJECT BEFORE HANDOVER TO ORGANIZATION
+---------------------------------------------------------
+1. Open Full Dashboard -> Settings -> "Project Control, Security & Organization Reset".
+2. Click "Delete All Data (Fresh Organization Reset)...".
+3. Enter the Master Reset password (default: beml54321).
+4. All tasks, demo tasks, activity history, and custom categories are wiped,
+   IDs reset to TC-0001, and sample tasks will NOT re-appear on next launch.
+
+DEFAULT SECURITY PASSWORDS (CHANGEABLE IN SETTINGS)
+---------------------------------------------------
+- Delete Activity History Password : beml12345
+- Delete All Data / Org Reset      : beml54321
